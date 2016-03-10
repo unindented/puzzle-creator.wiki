@@ -1,1 +1,1 @@
-Welcome to the puzzle-creator wiki!
+* [Privacy Policy](https://github.com/unindented/puzzle-creator/wiki/Privacy-Policy)
